@@ -1,0 +1,122 @@
+.filter-sec{
+    padding:37px 0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.col-3{
+    width: calc(8.33% *3);
+    padding: 0 15px;
+}
+.col-9{
+    width: calc(8.33% *9);
+    padding: 0 15px;
+}
+.filter-box{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.location{
+    margin-right:10px;
+}
+.right-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.bestseller-btn , .toprated-btn, .trending-btn, .healthy{
+    display: flex;
+    align-items: center;
+    max-width:190px;
+    padding:20px 30px;
+    border-radius:30px;
+    background:#FFE8C3;
+    margin-right:10px;
+}
+.order-box{
+    border: 1px solid  rgba(0 , 0, 0, 60%);
+    border-radius:20px;
+    margin-bottom:31px;
+}
+.order-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:38px 22px;
+}
+.pizza-image{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.pizza-image > img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+}
+.order-details{
+    max-width:311px;
+    margin-left:24px;
+}
+.biriyani-rating{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.rating{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-right:15px;
+}
+.green-tick{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.flat-btn{
+    padding:5px 4px;
+    background:#FF8000;
+    border-radius:10px;
+    font-size:13px;
+    color: #fff;
+}
+@media screen and (max-width:1200px){
+    .col-3{
+        width:50%;
+    }
+    .col-9{
+        width:50%;
+    }
+}
+@media screen and (max-width:1024px){
+    .col-3{
+        width:100%;
+    }
+    .col-9{
+        width:100%;
+    }
+}
+
+@media screen and (max-width:576px){
+    .bestseller-btn, .toprated-btn, .trending-btn, .healthy {
+        padding:11px 10px;
+    }
+    .pizza-image{
+        flex-wrap:wrap;
+    }
+    .pizza-image > img{
+        margin: 0 auto;
+    }
+}
+@media screen and (max-width:456px) {
+    .right-box{
+        flex-wrap:wrap;
+    }
+    .bestseller-btn{
+        margin: 0 5px 10px 0;
+    }
+    
+}

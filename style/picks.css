@@ -1,0 +1,53 @@
+.zingo-sec{
+    padding:120px 0;
+}
+.zingo-sec .row{
+    align-items:center;
+}
+.zingo-heading{
+    margin: 0 auto;
+    max-width:389px;
+    height:60px;
+    margin-bottom:50px;
+}
+.zingo-heading > h2{
+    text-align:center;
+}
+.zingo-preferred-card{
+    max-width:312px;
+    height:382px;
+    border: 1px solid rgba(0 , 0, 0, 20%);
+    border-radius:20px;
+}
+.zingo-card-image > img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    border-radius:20px;
+}
+.zingo-card-content{
+    height:182px;
+}
+.zingo-card-content > .card-txt{
+    font-size:20px;
+    font-weight:600;
+    padding:10px 15px;
+    /*margin-bottom:10px;*/
+}
+.zingo-about-box{
+    max-width:272px;
+    height:92px;
+    padding:20px;
+}
+.rest, .avg-rating,.time{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media screen and (max-width:1024px){
+    .zingo-preferred-card{
+        margin: 0 auto;
+        margin-bottom:20px;
+    }
+}

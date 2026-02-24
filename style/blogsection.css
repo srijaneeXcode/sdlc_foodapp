@@ -1,0 +1,255 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #fcf9f7;
+  color: #0f172a;
+}
+
+.blog-page {
+  padding: 80px 0 120px;
+}
+
+.container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+/* HEADER */
+.blog-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.main-title {
+  font-size: clamp(40px, 6vw, 72px);
+  font-weight: 900;
+}
+
+.sub-title {
+  margin-top: 16px;
+  color: #64748b;
+}
+
+.category-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.pill {
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pill.active {
+  background: #9f1239;
+  color: white;
+  border-color: #9f1239;
+}
+
+/* FEATURED */
+.featured-card {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  background: white;
+  border-radius: 40px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.08);
+}
+
+.featured-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-info {
+  padding: 48px;
+}
+
+.category-badge {
+  display: inline-block;
+  background: #ffe4e6;
+  color: #9f1239;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+
+.featured-info h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.featured-info p {
+  color: #475569;
+  line-height: 1.7;
+}
+
+.meta {
+  margin: 20px 0;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.read-more {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #0f172a;
+  color: white;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* GRID */
+.blog-grid {
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.blog-card {
+  background: white;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.floating-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #9f1239;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.card-content {
+  padding: 24px;
+}
+
+.card-meta {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.card-content h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.card-content p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+.text-link {
+  margin-top: 16px;
+  background: none;
+  border: none;
+  color: #9f1239;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* NEWSLETTER */
+.newsletter {
+  margin-top: 140px;
+}
+
+.newsletter-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: #0f172a;
+  color: white;
+  padding: 60px;
+  border-radius: 40px;
+}
+
+.news-badge {
+  background: #9f1239;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.newsletter-content h2 {
+  margin: 20px 0;
+  font-size: 36px;
+}
+
+.subscribe-form {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 999px;
+  border: none;
+}
+
+.subscribe-form button {
+  padding: 14px 28px;
+  border-radius: 999px;
+  border: none;
+  background: #9f1239;
+  color: white;
+  font-weight: 600;
+}
+
+.privacy-note {
+  margin-top: 16px;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.newsletter-image img {
+  width: 100%;
+  border-radius: 30px;
+  object-fit: cover;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .featured-card,
+  .newsletter-box {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}

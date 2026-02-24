@@ -1,0 +1,73 @@
+:root{
+    --hdr-top:#DC2625;
+    --top-text-color:#FFFFFF;
+    --bottom-text-color:#000000;
+}
+.How-It-Works-sec{
+    padding:120px 0;
+}
+.container{
+    max-width:1350px;
+    margin:0 auto;
+    padding:0 15px;
+    width:100%;
+}
+.col-3{
+    width: calc(8.33% *3);
+    padding: 0 15px;
+}
+.works-heading{
+    max-width:240px;
+    margin: 0 auto;
+    margin-bottom:60px;
+}
+.works-heading > h2{ 
+text-align:center;
+font-weight:400;
+color:var(--bottom-text-color);
+}
+.choose-your-food-sec{
+    max-width:322px;
+    height:234px;
+}
+.food-icon{
+    padding:0 97px;
+    margin-bottom:30px;
+}
+.food-heading{
+    padding:0 29px;
+    text-align:center;
+    font-size:24px;
+    font-weight:400;
+    color:var(--bottom-text-color);
+    margin-bottom:10px;
+}
+.food-content{
+    padding: 0 50px;
+    text-align:center;
+    text-transform:capitalize;
+    font-size:16px;
+    font-weight:400;
+    color:var(--bottom-text-color);
+}
+@media screen and (max-width:1200px){
+    .col-3{
+        width:50%;
+    }
+    .food-icon {
+    padding: 0 112px;
+    margin-bottom:20px;
+    }
+    .choose-your-food-sec {
+    margin: 0 auto;
+    margin-bottom: 65px;
+    }
+}
+@media screen and (max-width:576px){
+    .col-3{
+        width:100%;
+    }
+    .food-icon {
+        padding: 0 99px;
+    }
+}

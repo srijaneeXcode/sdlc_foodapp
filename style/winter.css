@@ -1,0 +1,107 @@
+:root{
+    --winter-banner:linear-gradient(to right, #FFC72C ,#DC2625);
+}
+.winter-special-banner-sec{
+    padding:120px 0;
+}
+.winter-special-banner-sec .row{
+    background: var(--winter-banner);
+    border-radius:44px;
+}
+.winter-banner-content{
+    max-width:400px;
+    height:188px;
+    padding:50px 92px;
+}
+.winter-banner-content > .offer-badge{
+    max-width:90px;
+    height:40px;
+    border-radius:68px;
+    padding:8px 15px;
+    margin-bottom:10px;
+    background: rgba( 255,255,255,20%);
+    color:#FFFFFF;
+}
+.winter-banner-content > h2{
+    color:#FFFFFF;
+    margin-bottom:10px;
+}
+.winter-banner-content > p{
+    font-size:18px;
+    font-weight:400;
+    color:#FFFFFF;
+    margin-bottom:30px;
+}
+.winter-banner-btn{
+    padding:50px 92px;
+}
+.winter-order-now{
+    border-radius:55px;
+    background:#FFFFFF;
+    color:#000000;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 15px;
+}
+.winter-banner-btn > .code-btn{
+    max-width:212px;
+    height:46px;
+    border:1px solid white;
+    border-radius:31px;
+    background:transparent;
+    padding:11px 15px;
+    margin-right:10px;
+    color:#FFFFFF;
+}
+.winter-banner-image > img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    margin-left: 16px;
+    border-top-right-radius: 35px;
+    border-bottom-right-radius: 35px;
+}
+@media screen and (max-width:1200px){
+    .winter-banner-image {
+        display:none;
+    }
+    .winter-banner-content{
+        width:400px;
+        padding:27px 38px;
+    }
+    .winter-banner-btn {
+    padding: 20px 30px;
+    }
+    .winter-banner-btn > .code-btn{
+        margin-bottom:10px;
+    }
+}
+@media screen and (max-width:576px){
+    .winter-banner-btn > .code-btn {
+    width: 190px;
+    padding: 8px 15px;
+
+}
+.winter-order-now {
+    font-size: 12px;
+    padding: 7px 10px;
+}
+}
+@media screen and (max-width:420px){
+    .winter-order-now {
+    font-size: 8px;
+    
+    padding: 7px 10px;
+}
+}
+@media screen and (max-width:320px){
+    .winter-banner-content > h2 {
+    font-size: 20px;
+    }
+    .winter-banner-content > p {
+    font-size: 13px;
+    }
+    .winter-order-now{
+        display:none;
+    }
+}

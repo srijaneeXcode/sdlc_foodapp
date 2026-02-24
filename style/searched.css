@@ -1,0 +1,108 @@
+:root{
+    --delivery-color:linear-gradient(to right, #DC2625, #FFC72C );
+}
+.searched-kolkata-sec{
+    padding:120px 0;
+}
+.searched-kolkata-sec .row{
+    align-items:center;
+}
+.col-4{
+    width: calc(8.33% *4);
+    padding: 0 15px;
+}
+.searched-heading{
+    margin-bottom:50px;
+}
+.searched-content-box{
+    max-width:424px;
+    /*height:189px;*/
+    border: 1px solid yellow;
+    border-radius:15px;
+}
+.delivering{
+    max-width:350px;
+    margin:25px 49px 30px 25px;
+    font-size:15px;
+    /*margin-bottom:30px;*/
+}
+.delivering > span{
+    font-size:31px;
+    color:transparent;
+    background:var(--delivery-color);
+    background-clip:text;
+    --webkit-background-clip:text;
+}
+.view-link{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin: 0 15px;
+}
+.view-link> .view{
+    color:#DC2625;
+}
+@media screen and (max-width:768px){
+    .delivering {
+    margin: 25px 49px 8px 25px;
+    } 
+    .col-4{
+        width:50%;
+    } 
+    .searched-content-box{
+        margin-bottom:10px;
+    }
+}
+@media screen and (max-width:576px){
+    .navbar-collapsed {
+        position: fixed;
+        top: 52px;
+        bottom: 0;
+        /* height: 100vh; */
+        right: -100%;
+        width: 60%;
+        background: white;
+        padding: 69px 20px;
+        transition: 0.4s ease;
+        z-index: 2000;
+    }
+    .navbar-collapsed > ul{
+        margin: 0 auto;
+    }
+        .delivering {
+        margin: 6px 38px 2px 20px;
+    }
+}
+@media screen and (max-width:425px){
+    .navbar-collapsed {
+        position: fixed;
+        top: 65px;
+        width: 50%;
+    }
+    .nav-links{
+        font-size:16px;
+        text-align:center;
+    }
+    .searched-content-box {
+        margin-bottom: 20px;
+    }
+
+    .delivering{
+        font-size:12px;
+        margin-bottom: 19px;
+    }
+    .view{
+        font-size:10px;
+    }
+    .view-link > img{
+        width:41px;
+    }
+    .view > svg{
+        display:none;
+    }
+}
+@media screen and (max-width:375px){
+    .cart-btn{
+        padding: 4px 9px;
+    }
+}

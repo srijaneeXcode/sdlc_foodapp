@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Detail</title>
+  <link rel="stylesheet" href="./style/blogdetail.css" />
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- Texture Overlay -->
+  <div class="texture"></div>
+
+  <!-- Scroll Indicator -->
+  <div class="scroll-indicator">
+    <div class="scroll-bar">
+      <div class="scroll-progress"></div>
+    </div>
+    <span>SCROLL</span>
+  </div>
+
+  <div class="container">
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <button class="back-btn">
+        <span class="line"></span>
+        Back to Journal
+      </button>
+    </nav>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <div class="tag">
+          <i data-lucide="zap"></i>
+          <span>Case Study — UX Architecture</span>
+        </div>
+
+        <h1>
+          Frictionless <br />
+          <span>Fulfilment</span>
+        </h1>
+      </div>
+
+      <div class="header-right">
+        <div>
+          <p>Published</p>
+          <h4>Oct 30, 2025</h4>
+        </div>
+        <div>
+          <p>Reading Time</p>
+          <h4>12 Minutes</h4>
+        </div>
+
+        <div class="actions">
+          <div class="icon"><i data-lucide="share-2"></i></div>
+          <div class="icon"><i data-lucide="bookmark"></i></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Image -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-img">
+        <img src="images/zingo-blog-7.jpeg" alt="Hero Image">
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="content">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-inner">
+          <h5>Core Topics</h5>
+          <ul>
+            <li>01. Cognitive Load</li>
+            <li>02. Transparency</li>
+            <li>03. Micro-Interactions</li>
+          </ul>
+
+          <div class="quote">
+            “The journey from craving to consumption is a battle of seconds.”
+          </div>
+        </div>
+      </aside>
+
+      <!-- Article -->
+      <article class="article">
+
+        <p class="intro">
+          The best online food ordering experiences are
+          <span>invisible</span>.
+        </p>
+
+        <h2><em>01</em> The Core Flow</h2>
+        <p>
+          The journey begins with browsing. Leading apps deploy smart filters
+          and predictive search. One-tap reordering eliminates decision fatigue.
+        </p>
+
+        <div class="image-note">
+          <img src="images/zingo-blog-5.jpeg" alt="">
+          <div class="note">
+            <small>Editor's Note</small>
+            <p>“Progressive disclosure hides optional fields until needed.”</p>
+          </div>
+        </div>
+
+        <h2><em>02</em> Transparency</h2>
+        <p>
+          Post-order anxiety is where many apps falter. Granular status updates
+          and dynamic ETAs transform waiting into engagement.
+        </p>
+
+        <div class="parallax">
+          <img src="images/zingo-blog-6.jpeg" alt="">
+        </div>
+
+        <h2>Micro-Interactions</h2>
+        <p>
+          Pulsing icons, animated progress bars, and preview-based loading states
+          reassure users that the system is working.
+        </p>
+
+      </article>
+
+    </main>
+
+    <!-- Related -->
+    <section class="related">
+      <div class="related-header">
+        <div>
+          <span>End of Article</span>
+          <h2>Next <em>Chapters</em></h2>
+        </div>
+        <button>Explore All Stories</button>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <img src="images/blog1.jpg" alt="">
+          <span class="badge">Food Trends</span>
+          <h3>The Future of Sustainable Packaging</h3>
+        </div>
+        <div class="card">
+          <img src="images/blog2.jpg" alt="">
+          <span class="badge">Food Trends</span>
+          <h3>The Future of Sustainable Packaging</h3>
+        </div>
+        <div class="card">
+          <img src="images/blog3.jpg" alt="">
+          <span class="badge">Food Trends</span>
+          <h3>The Future of Sustainable Packaging</h3>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script>
+  lucide.createIcons();
+</script>
+
+</body>
+</html>

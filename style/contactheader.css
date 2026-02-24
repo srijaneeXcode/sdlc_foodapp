@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #fcf9f7;
+  color: #0f172a;
+}
+
+/* HEADER WRAPPER */
+.text-header {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+/* EYEBROW */
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #9f1239;
+  margin-bottom: 16px;
+}
+
+/* TITLE */
+.main-title {
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.highlight {
+  color: #9f1239;
+  font-style: italic;
+  font-family: serif;
+}
+
+/* SUB TEXT */
+.sub-text {
+  margin-top: 20px;
+  max-width: 540px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #475569;
+}
+
+/* QUICK CONTACT */
+.quick-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+/* CONTACT BOX */
+.contact-box {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 16px 32px rgba(0,0,0,0.08);
+}
+
+.box-icon {
+  font-size: 26px;
+}
+
+/* LABEL + TEXT */
+.contact-box label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.contact-box p {
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.contact-box a {
+  color: #9f1239;
+  text-decoration: none;
+}
+
+.contact-box a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 640px) {
+  .quick-contact {
+    grid-template-columns: 1fr;
+  }
+}

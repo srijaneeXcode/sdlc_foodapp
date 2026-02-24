@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #fcf9f7;
+  color: #0f172a;
+}
+
+.contact-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+}
+
+/* FORM CARD */
+.modern-card {
+  width: 100%;
+  max-width: 560px;
+  background: white;
+  padding: 48px;
+  border-radius: 32px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+
+.form-title {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 32px;
+}
+
+/* INPUTS */
+.input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.input-field {
+  margin-bottom: 24px;
+}
+
+.input-field input,
+.input-field select,
+.input-field textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-field textarea {
+  resize: none;
+}
+
+.input-field input:focus,
+.input-field select:focus,
+.input-field textarea:focus {
+  border-color: #9f1239;
+}
+
+/* BUTTON */
+.premium-btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 999px;
+  background: #9f1239;
+  color: white;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.premium-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(159, 18, 57, 0.4);
+}
+
+/* LOADING */
+.loading-card {
+  background: white;
+  padding: 60px;
+  border-radius: 32px;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid #f1f5f9;
+  border-top-color: #9f1239;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* SUCCESS / ERROR */
+.success-card {
+  background: white;
+  padding: 60px;
+  border-radius: 32px;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+
+.success-card h2 {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.success-card p {
+  color: #475569;
+}
+
+.error-border {
+  border: 2px solid #dc2626;
+}
+
+.simple-link {
+  margin-top: 24px;
+  background: none;
+  border: none;
+  color: #9f1239;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 640px) {
+  .input-row {
+    grid-template-columns: 1fr;
+  }
+
+  .modern-card {
+    padding: 32px;
+  }
+}
